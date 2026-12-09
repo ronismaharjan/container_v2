@@ -1,0 +1,23 @@
+{
+  "name": "Linux PC",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "change-me-strong",
+      "webPort": "6080",
+      "vncPort": "5901"
+    }
+  },
+
+  "forwardPorts": [6080],
+
+  "portsAttributes": {
+    "6080": {
+      "label": "Linux Desktop",
+      "protocol": "http"
+    }
+  },
+
+  "postAttachCommand": "echo 'Open port 6080 in the PORTS tab, then log in with your password.'"
+}
